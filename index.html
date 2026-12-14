@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grand Horizon Hotel | Luxury & Comfort</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+        /* Navigation */
+        header {
+            background: #1a252f;
+            color: #fff;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        header h1 {
+            font-size: 1.5rem;
+            color: #f39c12;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 500;
+        }
+        nav a:hover {
+            color: #f39c12;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                        url('https://unsplash.com') center/cover no-repeat;
+            height: 75vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: #fff;
+            padding: 0 20px;
+        }
+        .hero h2 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 25px;
+            max-width: 600px;
+        }
+        .btn {
+            background: #f39c12;
+            color: #fff;
+            padding: 12px 28px;
+            text-decoration: none;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .btn:hover {
+            background: #d68910;
+        }
+
+        /* Sections */
+        section {
+            padding: 60px 5%;
+            max-width: 1200px;
+            margin: auto;
+        }
+        h3.section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 40px;
+            color: #1a252f;
+        }
+
+        /* Rooms Grid */
+        .rooms-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+        .room-card {
+            background: #fff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: transform 0.2s;
+        }
+        .room-card:hover {
+            transform: translateY(-5px);
+        }
+        .room-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .room-info {
+            padding: 20px;
+        }
+        .room-info h4 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+        }
+        .price {
+            color: #f39c12;
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        /* Amenities */
+        .amenities {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            gap: 20px;
+            text-align: center;
+        }
+        .amenity-box {
+            background: #fff;
+            padding: 25px;
+            border-radius: 8px;
+            flex: 1 1 200px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        /* Booking Form */
+        .booking-container {
+            background: #fff;
+            padding: 35px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            max-width: 600px;
+            margin: auto;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        /* Footer */
+        footer {
+            background: #1a252f;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <h1>Grand Horizon</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#rooms">Rooms</a>
+            <a href="#amenities">Amenities</a>
+            <a href="#book">Book Now</a>
+        </nav>
+    </header>
+
+    <!-- Hero Banner -->
+    <div class="hero" id="home">
+        <h2>Welcome to Grand Horizon Hotel</h2>
+        <p>Experience unmatched comfort, modern luxury, and serene hospitality in the heart of the city.</p>
+        <a href="#book" class="btn">Reserve Your Stay</a>
+    </div>
+
+    <!-- Rooms Section -->
+    <section id="rooms">
+        <h3 class="section-title">Our Rooms & Suites</h3>
+        <div class="rooms-grid">
+            <div class="room-card">
+                <img src="https://unsplash.com" alt="Standard Room">
+                <div class="room-info">
+                    <h4>Standard Deluxe Room</h4>
+                    <span class="price">₹4,500 / night</span>
+                    <p>Cozy queen bed, high-speed Wi-Fi, city view, and complimentary breakfast.</p>
+                </div>
+            </div>
+            <div class="room-card">
+                <img src="https://unsplash.com" alt="Executive Suite">
+                <div class="room-info">
+                    <h4>Executive Suite</h4>
+                    <span class="price">₹8,000 / night</span>
+                    <p>Spacious king suite with private lounge area, workspace, and pool view.</p>
+                </div>
+            </div>
+            <div class="room-card">
+                <img src="https://unsplash.com" alt="Presidential Suite">
+                <div class="room-info">
+                    <h4>Presidential Suite</h4>
+                    <span class="price">₹15,000 / night</span>
+                    <p>Panoramic terrace, luxury jacuzzi, 24/7 butler service, and fine dining access.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities Section -->
+    <section id="amenities">
+        <h3 class="section-title">Hotel Amenities</h3>
+        <div class="amenities">
+            <div class="amenity-box">
+                <h4>Free High-Speed Wi-Fi</h4>
+                <p>Seamless connectivity across all rooms and lounges.</p>
+            </div>
+            <div class="amenity-box">
+                <h4>Infinity Pool & Spa</h4>
+                <p>Relax and unwind with temperature-controlled pools.</p>
+            </div>
+            <div class="amenity-box">
+                <h4>24/7 Multi-Cuisine Dining</h4>
+                <p>Freshly prepared local and international delicacies.</p>
+            </div>
+            <div class="amenity-box">
+                <h4>Airport Shuttle</h4>
+                <p>Complimentary pickup and drop-off for all guests.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Form -->
+    <section id="book">
+        <h3 class="section-title">Book a Room</h3>
+        <div class="booking-container">
+            <form id="bookingForm">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" placeholder="Enter your name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="room">Select Room Type</label>
+                    <select id="room">
+                        <option value="Standard Deluxe Room">Standard Deluxe Room (₹4,500/night)</option>
+                        <option value="Executive Suite">Executive Suite (₹8,000/night)</option>
+                        <option value="Presidential Suite">Presidential Suite (₹15,000/night)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="checkin">Check-in Date</label>
+                    <input type="date" id="checkin" required>
+                </div>
+                <div class="form-group">
+                    <label for="checkout">Check-out Date</label>
+                    <input type="date" id="checkout" required>
+                </div>
+                <button type="submit" class="btn" style="width: 100%;">Confirm Booking</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Grand Horizon Hotel. Deployed via Jenkins CI/CD Pipeline.</p>
+    </footer>
+
+    <script>
+        document.getElementById('bookingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('name').value;
+            const room = document.getElementById('room').value;
+            const checkin = document.getElementById('checkin').value;
+
